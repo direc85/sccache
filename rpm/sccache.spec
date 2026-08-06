@@ -1,5 +1,5 @@
 Name:           sccache
-Version:        0.12.0
+Version:        0.17.0
 Release:        0
 Summary:        Compiler wrapper which avoids compilation by utilizing a local or remote cache.
 License:        Apache-2.0
@@ -18,7 +18,7 @@ compilation when possible. Sccache has the capability to utilize caching in
 remote storage environments, including local and various cloud storage options.
 
 %prep
-%setup -q -n %{name}-%{version}
+%autosetup -n %{name}-%{version}/%{name}
 
 %build
 %include rpm/rust-env.inc
